@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+      body{
+        margin:0;
+        font-size:20px;
+        background-color:lightcyan
+      }
+        header{
+             background-color:burlywood;
+             
+             height:100vh;
+             color:white;
+             display:flex;
+             flex-direction: column;
+             justify-content: center;
+             align-items:center;
+      }
+      h1{
+        color:#2193F6;
+        font-size:50px;
+      }
+      header h1{
+        margin:0;
+        color:white;
+      }
+      .button{
+        height:40px;
+        width:140px;
+        border:none;
+        border-radius:20px;
+        cursor: pointer;
+      }
+      .button:hover{
+        color:red;
+        background-color:violet;
+      }
+     main{
+      padding:20px;
+     }
+        
+     section{
+      margin-bottom:20px;
+      height:100vh;
+      border:1px solid grey;
+      border-radius:20px;
+      display:flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items:center;
+      
+     }
+     .submit{
+        height:40px;
+        width:140px;
+        border:none;
+        border-radius:20px;
+        cursor: pointer;
+        background-color:#2193F6;
+      }
+      .submit:hover{
+        color:white;
+        
+     }
+     input{
+      border-radius:5px;
+      border:1px solid grey;
+      height:25px;
+     }
+     .fixedbutton{
+      position:fixed;
+      bottom:10px;
+      right:10px;
+      height:70px;
+      width:70px;
+      border-radius:50px;
+      cursor:pointer;
+      background-color:#2193F6;
+      color:white;
+     }
+     footer{
+      height:200px;
+      background-color:black;
+      color:white;
+      display:flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items:center;
+     }
+     
+     
+    
+
+  </style>
+</head>
+<body>
+   
+      <header>
+         
+          <h1>WELCOME TO MY PORTFOLIO</h1>
+          <div>
+           <a href="#About">
+             <button class="button">
+              About
+             </button>
+           </a>
+            <a href="#Skills">
+             <button class="button">
+              Skills
+             </button>
+           </a>
+            <a href="#Projects">
+             <button class="button">
+              Projects
+             </button>
+           </a>
+            <a href="#Contact">
+             <button class="button">
+              Contact
+             </button>
+           </a>
+          </div>
+
+      </header>
+      <br>
+      <main>
+        <section id="About">
+            <h1>About</h1>
+            <img src="image.jpg" alt="image not loaded" height="300">
+            <p>Hi! This is KOTA. PRIYANKA <br> Iam Electric Engerring Students from RGM college,Nandyala.<br>This is my <b>first project</b> I like to share my thoughts openly.<br> Iam intrested in learning ful stack web development.<br>Iam very eger to do my first Project.</p>
+      
+        </section>
+        <br>
+        <section id="Skills">
+            <h1>Skills</h1>
+            <ol>
+             <li>Python</li>
+             <li>Basics in C</li>
+             <li>Full Stack</li>
+             <li>Basics in Data Structures</li>
+            </ol>
+         </section>
+        <br>
+        <section id="Projects">
+          <h1>Projects</h1>
+          <table border="1">
+            <tr>
+              <th>Project</th>
+              <th>Description</th>
+            </tr>
+            <tr>
+              <td>Guess Number</td>
+              <td>Guessing the number from a random numbers(using python).</td>
+            </tr>
+            <tr>
+              <td>Dice Rolling</td>
+              <td>Rolling Dice to get a numbettwn 1-6(using python).</td>
+            </tr>
+             <tr>
+              <td>Syllabus Website</td>
+              <td>creating a website for syllabus of IV-1 Electrical department(using HTML&CSS).</td>
+            </tr>
+            <tr>
+              <td>My Portfolio</td>
+              <td>creating My Fortfolio(using HTML&CSS).</td>
+            </tr>
+          </table>
+        </section>
+        <br>
+      <form>
+       <section id="Contact">
+        <h1>Contact</h1>
+        <p>Feel free to contact me</p>
+        <form action="">
+          <div>
+          <label for="Name">Name</label>
+          <input type="text" id="Name">
+          </div>
+          <br>
+          <div>
+          <label for="E-Mail">E-Mail</label>
+          <input type="text" id="E-Mail" size="30">
+          </div>
+          <br>
+          <div>
+          <b>Gender:</b>
+          <input type="radio" id="Male" name="Gender" value="Male">
+          <label for="Male">Male</label>
+          <input type="radio" id="Female" name="Gender" value="Female">
+          <label for="Female">Female</label>
+          </div>
+          <br>
+          
+          <div>
+          <label for="Mobile">Mobile</label>
+          <input type="text" id="Mobile" size="10">
+          </div>
+          <br>
+          <div>
+          <b> Intrest:</b>
+          <input type="checkbox" id="Intrest" name="Intrest" value="Web Develpment">
+          <label for="Intrest">Web Development</label>
+          <input type="checkbox" id="Intrest" name="Intrest" value="Data Analyst">
+          <label for="Intrest">Data Analyst</label>
+          <input type="checkbox" id="Intrest" name="Intrest" value="C & C++">
+          <label for="Intrest">C & C++</label>
+          </div>
+          <br>
+          <div>
+          <label for="BIO">BIO (upto 200 characters):</label>
+          <input type="text">
+          </div>
+          <br>
+   
+          
+          <button type="submit">Submit</button>
+        </form>
+       
+        <br><br>
+      </section>
+        <footer>
+            <p>thank you visiting my portifolio</p>
+            <p>copyright @ 2025 kota priyanka</p>
+     </main>    
+             <button class="fixedbutton" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">Top</button>>
+        </footer>
+        
+     
+    </form>
+</body>       
+</html>
